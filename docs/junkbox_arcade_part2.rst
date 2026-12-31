@@ -1,5 +1,5 @@
-Junkbox Arcade
-==============
+Junkbox Arcade - Part 2
+=======================
 
 .. raw:: html
 
@@ -38,7 +38,7 @@ It should also be easy to port the games to other platforms, too. As long as you
 
 
 Chess
-=====
+-----
 
 .. image:: images/junkbox_arcade/chess_screenshot.png
 
@@ -49,7 +49,7 @@ I only had to make a couple of small changes. The original code had a 16-megabyt
 .. image:: images/junkbox_arcade/chess_pieces.jpg
 
 Snake
-=====
+-----
 
 .. image:: images/junkbox_arcade/snake_screenshot.png
 
@@ -57,14 +57,14 @@ Sometimes the simplest games are the most playable, and they don't get much simp
 
 
 Tetris
-======
+------
 
 .. image:: images/junkbox_arcade/tetroids_screenshot.png
 
 While Snake had a massive reach, it's still not the most popular game ever released. That title probably goes to Tetris with over 520 million sales across all its versions. Tetris contributed to the success of the Game Boy, achieving 35 million sales. In my version of this classic game, I've tried to keep to the feel of the Game Boy version. For my next game, I wanted to make something similar to classic turn-based artillery games like `Gorillas <https://en.wikipedia.org/wiki/Gorillas_(video_game)>`_ and `Scorched Earth <https://en.wikipedia.org/wiki/Scorched_Earth_(video_game)>`_. I set my version in space with less gravity. So, the game is set on an exoplanet where terraformers reshape the landscape and each other.
 
 Mahjong Solitaire
-=================
+-----------------
 
 .. image:: images/junkbox_arcade/mahjong_screenshot.png
 

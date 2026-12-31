@@ -26,7 +26,7 @@ Quick Links
 -----------
 
  - `github page <https://github.com/dawsonjon/JunkboxArcade>`__
- - `Arduino sketch <https://github.com/dawsonjon/JunkboxArcade/tree/main/invaderoids>`__
+ - `Arduino sketch <https://github.com/dawsonjon/JunkboxArcade/tree/main/Pico-Games>`__
  - `3D printed enclosure sketch <https://github.com/dawsonjon/JunkboxArcade/tree/main/enclosure>`__
 
 Hardware
@@ -109,7 +109,7 @@ Software
 
 The core planetarium code is written in C++ and can even be compiled to run on a desktop PC. Some of the  hardware-specific operations, such as the display driver, have been tailored to the Raspberry Pi Pico platform.
 
-A demo version is available as an `Arduino sketch <https://github.com/dawsonjon/Pico-Planetarium/tree/main/pico_planetarium>`__. The easiest way to set up a C++ development environment for the Pico is via the `Arduino Pico port by Earle Philhower <https://github.com/earlephilhower/arduino-pico>`__, which supports both the standard Pico and the Wi-Fi-enabled Pico W.
+A demo version is available as an `Arduino sketch <https://github.com/dawsonjon/JunkboxArcade/tree/main/Pico-Games>`__. The easiest way to set up a C++ development environment for the Pico is via the `Arduino Pico port by Earle Philhower <https://github.com/earlephilhower/arduino-pico>`__, which supports both the standard Pico and the Wi-Fi-enabled Pico W.
 
 This toolchain can be installed in just a few minutes using the `Boards Manager instructions <https://github.com/earlephilhower/arduino-pico?tab=readme-ov-file#installing-via-arduino-boards-manager>`__, and is supported by extensive `online documentation <https://arduino-pico.readthedocs.io/en/latest/>`__.
 

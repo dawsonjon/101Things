@@ -14,6 +14,7 @@ Welcome to 101 Things's documentation!
    walkie_talkie
    ham_fist
    junkbox_arcade
+   junkbox_arcade_part2
    planetarium
    sstv_decoder
    sstv_decoder_part2

@@ -1,5 +1,5 @@
-mogrify -resize 800x800\> -strip walkie_talkie/*.jpg
+mogrify -resize 800x800\> -strip junkbox_arcade/*.jpg
 jpegoptim --max=85 walkie_talkie/*.jpg
-mogrify -resize 800x800\> -strip walkie_talkie/*.png
-optipng -o7 walkie_talkie/*.png
+mogrify -resize 800x800\> -strip junkbox_arcade/*.png
+optipng -o7 junkbox_arcade/*.png
 

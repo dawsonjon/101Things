@@ -5,7 +5,7 @@ Junkbox Arcade - Part 2
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/8M-rQ7nZI7E?si=DgWimmyP7sQgGEpA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Last year we built the Jugbox Arcade, a simple arcade game using a Pi Pico and a cheap TFT display. So far, it has only one game, so it's time to add more! In the second part, I added five more games.
+Last year we built the Junkbox Arcade, a simple arcade game using a Pi Pico and a cheap TFT display. So far, it has only one game, so it's time to add more! In the second part, I added five more games.
 
 
 Junkbox Arcade uses a PI Pico and a cheap ILI9341 display. It's easy to build. It can easily be put into a breadboard, or it can be installed in a custom 3D-printed case. Add pictures. The details of the original build can be found in the `original article <https://101-things.readthedocs.io/en/latest/junkbox_arcade.html>`_, including:
